@@ -1,7 +1,14 @@
-# **Shadow Donkey Kong - Game Guide & Git Log Instructions**
+## 🎥 Game Demo
+
+Watch the **Shadow Donkey Kong** gameplay/demo video on YouTube Studio:
+
+[Watch the Shadow Donkey Kong Demo](https://studio.youtube.com/video/fdZ2quNEL5g/edit?theme=dark)
+
+
+# **Shadow Donkey Kong - Game Guide 
 
 ## **📌 Overview**
-This document provides an overview of the **Shadow Donkey Kong game** and instructions on how to log **Git commit history** using a Bash script.
+This document provides an overview of the **Shadow Donkey Kong game**
 
 ---
 
