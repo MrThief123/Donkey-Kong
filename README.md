@@ -5,7 +5,7 @@ Watch the **Shadow Donkey Kong** gameplay/demo video on YouTube Studio:
 [Watch the Shadow Donkey Kong Demo](https://studio.youtube.com/video/fdZ2quNEL5g/edit?theme=dark)
 
 
-# **Shadow Donkey Kong - Game Guide 
+# Shadow Donkey Kong - Game Guide 
 
 ## **📌 Overview**
 This document provides an overview of the **Shadow Donkey Kong game**
